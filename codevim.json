@@ -1,0 +1,22 @@
+{
+    "version": "0.1.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/afraprg/codevim/releases/download/v0.1.2/codevim_0.1.2_windows_amd64.zip",
+            "bin": [
+                "codevim_0.1.2_windows_amd64/codevim.exe"
+            ],
+            "hash": "7977dd423e62826795501c67ee91929aa38a608c7dabd7cf81a2c64a4cadf888"
+        },
+        "arm64": {
+            "url": "https://github.com/afraprg/codevim/releases/download/v0.1.2/codevim_0.1.2_windows_arm64.zip",
+            "bin": [
+                "codevim_0.1.2_windows_arm64/codevim.exe"
+            ],
+            "hash": "e1ea92c3c585582ca983873f794e270e864d3cab4a7d4cee54d41002077303ff"
+        }
+    },
+    "homepage": "https://github.com/afraprg/codevim",
+    "license": "MIT",
+    "description": "Terminal code editor with JetBrains-style shortcuts"
+}
