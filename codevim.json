@@ -1,19 +1,19 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/afraprg/codevim/releases/download/v0.1.2/codevim_0.1.2_windows_amd64.zip",
+            "url": "https://github.com/afraprg/codevim/releases/download/v0.1.3/codevim_0.1.3_windows_amd64.zip",
             "bin": [
-                "codevim_0.1.2_windows_amd64/codevim.exe"
+                "codevim_0.1.3_windows_amd64/codevim.exe"
             ],
-            "hash": "7977dd423e62826795501c67ee91929aa38a608c7dabd7cf81a2c64a4cadf888"
+            "hash": "a107d3d2203fc7d35cf923315a5e4de8c72dedf62e1aefc7504fd306c3e06a5c"
         },
         "arm64": {
-            "url": "https://github.com/afraprg/codevim/releases/download/v0.1.2/codevim_0.1.2_windows_arm64.zip",
+            "url": "https://github.com/afraprg/codevim/releases/download/v0.1.3/codevim_0.1.3_windows_arm64.zip",
             "bin": [
-                "codevim_0.1.2_windows_arm64/codevim.exe"
+                "codevim_0.1.3_windows_arm64/codevim.exe"
             ],
-            "hash": "e1ea92c3c585582ca983873f794e270e864d3cab4a7d4cee54d41002077303ff"
+            "hash": "721433b63443341b5860c6a2d57063a77d94f5d463d355c6c75531e4d94f3ecc"
         }
     },
     "homepage": "https://github.com/afraprg/codevim",
